@@ -30645,14 +30645,14 @@
                      "Ubicacion":  "A001",
                      "Referencia":  "Om 003",
                      "Usuario":  "Felix Fermin Lopez Jimenez",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1796104800000)\/",
+                     "TipoProc":  "Despacho",
+                     "KilosSometidos":  20000.00,
+                     "SacosSometidos":  20.00,
+                     "Observacion":  "",
+                     "UsuarioProc":  "Marianeth"
                  },
                  {
                      "Ticket":  "G-27963",
@@ -30671,14 +30671,14 @@
                      "Ubicacion":  "A001",
                      "Referencia":  "Om 003",
                      "Usuario":  "Felix Fermin Lopez Jimenez",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1796104800000)\/",
+                     "TipoProc":  "Despacho",
+                     "KilosSometidos":  20000.00,
+                     "SacosSometidos":  20.00,
+                     "Observacion":  "",
+                     "UsuarioProc":  "Marianeth"
                  },
                  {
                      "Ticket":  "G-27964",
