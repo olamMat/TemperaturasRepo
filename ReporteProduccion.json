@@ -32933,14 +32933,14 @@
                      "Ubicacion":  "H004",
                      "Referencia":  "",
                      "Usuario":  "Carlos Steven",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1796191200000)\/",
+                     "TipoProc":  "Ingreso a Trillo",
+                     "KilosSometidos":  205.62,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "OM O8",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "R00015",
