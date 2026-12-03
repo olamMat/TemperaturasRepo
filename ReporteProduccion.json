@@ -5347,14 +5347,14 @@
                      "Ubicacion":  "H004",
                      "Referencia":  "",
                      "Usuario":  "Felix Fermin Lopez Jimenez",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1796191200000)\/",
+                     "TipoProc":  "Ingreso a Trillo",
+                     "KilosSometidos":  495.60,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "OM 08",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "8587",
