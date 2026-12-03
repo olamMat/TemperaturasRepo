@@ -10963,14 +10963,14 @@
                      "Ubicacion":  "D001",
                      "Referencia":  null,
                      "Usuario":  "Gabriela",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1796191200000)\/",
+                     "TipoProc":  "Ingreso a Trillo",
+                     "KilosSometidos":  146.40,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "OM 08",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "B00003",
