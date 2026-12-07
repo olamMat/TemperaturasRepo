@@ -41383,14 +41383,14 @@
                      "Ubicacion":  "I004",
                      "Referencia":  "",
                      "Usuario":  "Carlos Steven",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1796623200000)\/",
+                     "TipoProc":  "Ingreso a Trillo",
+                     "KilosSometidos":  98.31,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "OM 11",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "U00083",
