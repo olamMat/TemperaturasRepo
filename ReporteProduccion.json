@@ -34961,14 +34961,14 @@
                      "Ubicacion":  "D009",
                      "Referencia":  "",
                      "Usuario":  "Carlos Steven",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1796882400000)\/",
+                     "TipoProc":  "Ingreso a Trillo",
+                     "KilosSometidos":  4275.80,
+                     "SacosSometidos":  6.00,
+                     "Observacion":  "OM 05",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "CA0013",
