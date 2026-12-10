@@ -14395,14 +14395,14 @@
                      "Ubicacion":  "D001",
                      "Referencia":  "",
                      "Usuario":  "Carlos Steven",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1796882400000)\/",
+                     "TipoProc":  "Ingreso a Trillo",
+                     "KilosSometidos":  23.28,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "OM 07",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "B00063",
@@ -42423,14 +42423,14 @@
                      "Ubicacion":  "D008",
                      "Referencia":  "",
                      "Usuario":  "Carlos Steven",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1796882400000)\/",
+                     "TipoProc":  "Ingreso a Trillo",
+                     "KilosSometidos":  507.40,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "OM 07",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "R00140",
