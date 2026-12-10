@@ -22,6 +22,27 @@
                 ],
     "rows":  [
                  {
+                     "Time_Stamp":  "\/Date(1796868733000)\/",
+                     "Secadora 1":  "58.17",
+                     "Secadora 2":  "58.33",
+                     "Secadora 3":  "60.71",
+                     "Secadora 4":  "67.57",
+                     "Secadora 5":  "57.81",
+                     "Secadora 6":  "65.16",
+                     "Secadora 7":  "58.73",
+                     "Secadora 8":  "57.65",
+                     "Secadora 9":  "60.95",
+                     "Secadora 10":  "52.91",
+                     "Secadora 11":  "29.12",
+                     "Secadora 12":  "64.02",
+                     "Secadora 13":  "28.26",
+                     "Secadora 14":  "29.88",
+                     "Secadora 15":  "55.03",
+                     "Secadora 16":  "54.88",
+                     "Secadora 17":  "63.71",
+                     "Secadora 18":  "66.93"
+                 },
+                 {
                      "Time_Stamp":  "\/Date(1796868133000)\/",
                      "Secadora 1":  "60.22",
                      "Secadora 2":  "61.03",
