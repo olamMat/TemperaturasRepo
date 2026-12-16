@@ -45647,14 +45647,14 @@
                      "Ubicacion":  "C012",
                      "Referencia":  "017-437-0006",
                      "Usuario":  "carlos",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1797055200000)\/",
+                     "TipoProc":  "Despacho",
+                     "KilosSometidos":  20000.00,
+                     "SacosSometidos":  20.00,
+                     "Observacion":  "",
+                     "UsuarioProc":  "Marianeth"
                  },
                  {
                      "Ticket":  "G-28044",
