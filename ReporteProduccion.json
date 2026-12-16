@@ -42683,14 +42683,14 @@
                      "Ubicacion":  "D010",
                      "Referencia":  null,
                      "Usuario":  "Sahomy",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1797400800000)\/",
+                     "TipoProc":  "Ingreso a Reproceso",
+                     "KilosSometidos":  7868.78,
+                     "SacosSometidos":  114.00,
+                     "Observacion":  "RP 001",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "G-23869",
@@ -45439,14 +45439,14 @@
                      "Ubicacion":  "C011",
                      "Referencia":  "017-437-0006",
                      "Usuario":  "carlos",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1797400800000)\/",
+                     "TipoProc":  "Ingreso a Reproceso",
+                     "KilosSometidos":  20000.00,
+                     "SacosSometidos":  20.00,
+                     "Observacion":  "RP 001",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "G-28017",
