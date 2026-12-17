@@ -45116,7 +45116,7 @@
                      "Propiedad":  "Ofi",
                      "FechaEntrada":  "\/Date(1796450400000)\/",
                      "Material":  "Oro SHG",
-                     "QualityGrade":  "ORO SHG",
+                     "QualityGrade":  "ORO SHG BC-15",
                      "Taza":  "Limpia",
                      "Certificacion":  "SBX",
                      "KilosNetos":  4454.65,
@@ -45138,7 +45138,7 @@
                  },
                  {
                      "Ticket":  "G-27997",
-                     "TipoProceso":  "Compra oro",
+                     "TipoProceso":  "Obtenido de trilla",
                      "Propiedad":  "Ofi",
                      "FechaEntrada":  "\/Date(1797400800000)\/",
                      "Material":  "Oro Certificado",
