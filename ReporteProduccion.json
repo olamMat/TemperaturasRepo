@@ -27993,14 +27993,14 @@
                      "Ubicacion":  "D008",
                      "Referencia":  "",
                      "Usuario":  "Carlos Steven",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1797573600000)\/",
+                     "TipoProc":  "Ingreso a Trillo",
+                     "KilosSometidos":  2000.60,
+                     "SacosSometidos":  3.00,
+                     "Observacion":  "OM 13",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "C20480",
