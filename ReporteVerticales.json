@@ -12,6 +12,17 @@
                 ],
     "rows":  [
                  {
+                     "Time_Stamp":  "\/Date(1797780780000)\/",
+                     "Vertical 1":  "246.29",
+                     "Vertical 2":  "52.03",
+                     "Vertical 3":  "28.02",
+                     "Vertical 4":  "27.44",
+                     "Vertical 5":  "61.26",
+                     "Vertical 6":  "28.19",
+                     "Vertical 7":  "27.41",
+                     "Vertical 8":  "27.00"
+                 },
+                 {
                      "Time_Stamp":  "\/Date(1797780180000)\/",
                      "Vertical 1":  "246.29",
                      "Vertical 2":  "55.54",
