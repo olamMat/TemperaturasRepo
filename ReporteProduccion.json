@@ -13797,14 +13797,14 @@
                      "Ubicacion":  "H004",
                      "Referencia":  null,
                      "Usuario":  "Sahomy",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1798437600000)\/",
+                     "TipoProc":  "Consolidación",
+                     "KilosSometidos":  71.91,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "CONSOLIDACION TK 9487",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "9490",
