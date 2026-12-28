@@ -17229,14 +17229,14 @@
                      "Ubicacion":  "C008",
                      "Referencia":  "",
                      "Usuario":  "Carlos Steven",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1798437600000)\/",
+                     "TipoProc":  "Consolidación",
+                     "KilosSometidos":  155.90,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "",
+                     "UsuarioProc":  "Marling Arelys Lopez"
                  },
                  {
                      "Ticket":  "A00206",
