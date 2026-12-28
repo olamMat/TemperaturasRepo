@@ -63327,14 +63327,14 @@
                      "Ubicacion":  "I004",
                      "Referencia":  null,
                      "Usuario":  "Sahomy",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1798437600000)\/",
+                     "TipoProc":  "Consolidación",
+                     "KilosSometidos":  228.99,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "CONSOLIDACION TK M00148",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "M00149",
@@ -69645,14 +69645,14 @@
                      "Ubicacion":  "I004",
                      "Referencia":  null,
                      "Usuario":  "Sahomy",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1798437600000)\/",
+                     "TipoProc":  "Consolidación",
+                     "KilosSometidos":  776.68,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "CONSOLIDACION TK T00180",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "T00181",
