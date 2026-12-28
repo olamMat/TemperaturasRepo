@@ -26251,14 +26251,14 @@
                      "Ubicacion":  "H005",
                      "Referencia":  "",
                      "Usuario":  "Carlos Steven",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1798437600000)\/",
+                     "TipoProc":  "Consolidación",
+                     "KilosSometidos":  846.19,
+                     "SacosSometidos":  2.00,
+                     "Observacion":  "CONSOLIDACION TK C17315",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "C17316",
@@ -71595,14 +71595,14 @@
                      "Ubicacion":  "H005",
                      "Referencia":  "",
                      "Usuario":  "Carlos Steven",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1798437600000)\/",
+                     "TipoProc":  "Consolidación",
+                     "KilosSometidos":  162.25,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "CONSOLIDACION TK U00002",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "U00003",
