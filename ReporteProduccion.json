@@ -25107,14 +25107,14 @@
                      "Ubicacion":  "I008",
                      "Referencia":  null,
                      "Usuario":  "Sahomy",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1798524000000)\/",
+                     "TipoProc":  "Ingreso a Trillo",
+                     "KilosSometidos":  18.37,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "OM 17",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "B00508",
@@ -79967,14 +79967,14 @@
                      "Ubicacion":  "I008",
                      "Referencia":  null,
                      "Usuario":  "Sahomy",
-                     "Estado":  "ACTIVO",
+                     "Estado":  "Total",
                      "ICO":  null,
-                     "FechaProd":  null,
-                     "TipoProc":  null,
-                     "KilosSometidos":  null,
-                     "SacosSometidos":  null,
-                     "Observacion":  null,
-                     "UsuarioProc":  null
+                     "FechaProd":  "\/Date(1798524000000)\/",
+                     "TipoProc":  "Ingreso a Trillo",
+                     "KilosSometidos":  22.57,
+                     "SacosSometidos":  1.00,
+                     "Observacion":  "OM 17",
+                     "UsuarioProc":  "Sahomy Marcela Pozo Bello"
                  },
                  {
                      "Ticket":  "V00279",
